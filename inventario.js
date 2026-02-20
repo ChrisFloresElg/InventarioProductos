@@ -1,7 +1,7 @@
-// =======================================================
+
 // Clase Producto
 // Representa un producto dentro de un sistema de inventario
-// =======================================================
+
 
 class Producto {
 
@@ -43,9 +43,9 @@ class Producto {
 }
 
 
-// =======================================================
+
 // Creación de instancias (objetos)
-// =======================================================
+
 
 const prod1 = new Producto('Teclado', 25000, 10);
 const prod2 = new Producto('Mouse', 12000, 5);
@@ -66,10 +66,10 @@ console.log(prod1.informacion);
 console.log(`El producto más caro es: ${Producto.compararPrecio(prod1, prod2)}`);
 
 
-// =======================================================
+
 // Uso de Arrow Function + filter()
 // Filtrar productos con bajo stock (< 5)
-// =======================================================
+
 
 // Lista de productos
 const listaProductos = [
